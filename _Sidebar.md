@@ -1,7 +1,7 @@
 # Contents
 
 * [Home](./Home)
-* [Development Approach](./Approach)
+* [Development Approach](./Development-Approach)
 * [Functionality](./Functionality)
 * [Libraries and Frameworks](./Libraries)
 * [Code Structure](./Structure)
