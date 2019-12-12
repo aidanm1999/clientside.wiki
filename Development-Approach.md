@@ -1,4 +1,3 @@
-# Development Approach
 When analysing the brief, I understood that there was core functionality and additional functionality that would be implemented. For this reason my development methodology was ‘Evolutionary Prototyping’. This methodology allows you to focus on core functionality of the application and releasing incremental updates to the system which builds on the core functionality to create more features and a polished system. 
 
 To manage the progression of the application and ensure that I met all deadlines in a timely manner, I used an agile framework; Kanban. Kanban allows you to focus on tasks that matter by splitting all tasks into three sections. The first section ‘To Do’ shows all tasks that have not begun, ‘Doing’ are the tasks that are currently under progress and ‘Done’ are all tasks that have been completed towards the success of the project.
